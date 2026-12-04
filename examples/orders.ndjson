@@ -1,0 +1,7 @@
+{"id":"e1","order":"DEMO-01","type":"paid","at":"2026-01-01T10:00:00Z"}
+{"id":"e2","order":"DEMO-02","type":"paid","at":"2026-01-01T11:00:00Z"}
+{"id":"e3","order":"DEMO-02","type":"shipped","at":"2026-01-02T09:00:00Z"}
+{"id":"e4","order":"DEMO-03","type":"paid","at":"2026-01-09T12:00:00Z"}
+{"id":"e5","order":"DEMO-04","type":"paid","at":"2026-01-03T08:00:00Z"}
+{"id":"e6","order":"DEMO-04","type":"refunded","at":"2026-01-03T12:00:00Z"}
+{"id":"e7","order":"DEMO-05","type":"delivered","at":"2026-01-09T12:00:00Z"}

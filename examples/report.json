@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-01-10T00:00:00+00:00",
+  "orders_seen": 5,
+  "issues": [
+    {
+      "order": "DEMO-01",
+      "code": "shipping_overdue",
+      "due": "2026-01-04T10:00:00+00:00"
+    },
+    {
+      "order": "DEMO-02",
+      "code": "delivery_overdue",
+      "due": "2026-01-09T09:00:00+00:00"
+    },
+    {
+      "order": "DEMO-05",
+      "code": "delivery_without_shipment",
+      "event": "e7"
+    },
+    {
+      "order": "DEMO-05",
+      "code": "event_before_payment",
+      "event": "e7",
+      "type": "delivered"
+    }
+  ]
+}
